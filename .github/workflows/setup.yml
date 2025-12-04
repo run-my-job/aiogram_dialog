@@ -3,19 +3,10 @@
 
 name: CI
 
-on:
-  push:
-    branches: [develop]
-    paths-ignore:
-      - "docs/**"
-  pull_request:
-    branches: [develop]
-    paths-ignore:
-      - "docs/**"
-
+on: push
 jobs:
   cpython:
-    runs-on: ${{ matrix.os }}
+    runs-on: puzl-ubuntu-latest
     strategy:
       matrix:
         os:
